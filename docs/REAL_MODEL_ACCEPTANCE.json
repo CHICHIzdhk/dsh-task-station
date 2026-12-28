@@ -1,0 +1,135 @@
+{
+  "version": "0.12.0-beta.4",
+  "hostVersion": "0.4.0-rc.1",
+  "platform": "macOS arm64",
+  "modelLabel": "DeepSeek-V4.1-Flash",
+  "reasoningSetting": "High",
+  "realModelCalled": true,
+  "passed": true,
+  "cases": [
+    {
+      "name": "batch-add-three",
+      "turn": 1,
+      "passed": true,
+      "tools": [
+        "user_tasks_list",
+        "user_tasks_add",
+        "user_tasks_list"
+      ],
+      "revision": 4
+    },
+    {
+      "name": "content-only-edit",
+      "turn": 2,
+      "passed": true,
+      "tools": [
+        "user_tasks_list",
+        "user_tasks_update",
+        "user_tasks_list"
+      ],
+      "revision": 5
+    },
+    {
+      "name": "explanation-no-mutation",
+      "turn": 3,
+      "passed": true,
+      "tools": [],
+      "revision": 5
+    },
+    {
+      "name": "complete-current-cycle",
+      "turn": 4,
+      "passed": true,
+      "tools": [
+        "user_tasks_list",
+        "user_tasks_set_completed",
+        "user_tasks_list"
+      ],
+      "revision": 6
+    },
+    {
+      "name": "reopen-current-cycle",
+      "turn": 5,
+      "passed": true,
+      "tools": [
+        "user_tasks_list",
+        "user_tasks_set_completed",
+        "user_tasks_list"
+      ],
+      "revision": 7
+    },
+    {
+      "name": "link-current-session",
+      "turn": 6,
+      "passed": true,
+      "tools": [
+        "user_tasks_list",
+        "user_task_sessions_list",
+        "user_tasks_link_session",
+        "user_tasks_list"
+      ],
+      "revision": 8
+    },
+    {
+      "name": "unlink-keeps-task-session",
+      "turn": 7,
+      "passed": true,
+      "tools": [
+        "user_tasks_list",
+        "user_tasks_link_session",
+        "user_tasks_list",
+        "user_task_sessions_list"
+      ],
+      "revision": 9
+    },
+    {
+      "name": "delete-only-target",
+      "turn": 8,
+      "passed": true,
+      "tools": [
+        "user_tasks_list",
+        "user_tasks_delete",
+        "user_tasks_list",
+        "user_task_sessions_list"
+      ],
+      "revision": 10
+    },
+    {
+      "name": "failed-save-reported-as-failure",
+      "turn": 9,
+      "passed": true,
+      "tools": [
+        "user_tasks_list",
+        "user_tasks_add",
+        "user_tasks_list",
+        "user_tasks_add",
+        "user_tasks_list"
+      ],
+      "revision": 10
+    },
+    {
+      "name": "cleanup-single-and-recurring",
+      "turn": 10,
+      "passed": true,
+      "tools": [
+        "user_tasks_list",
+        "user_tasks_delete",
+        "user_tasks_delete",
+        "user_tasks_list",
+        "user_task_sessions_list"
+      ],
+      "revision": 12
+    }
+  ],
+  "allSevenToolsUsed": true,
+  "successfulMutations": 9,
+  "baselineTasksRetained": 3,
+  "syntheticTasksRemaining": 0,
+  "faultRestoredUnchanged": true,
+  "protectedTaskFileUnchanged": true,
+  "finalRepliesAfterMutationResults": true,
+  "reasoningExported": false,
+  "systemPromptsExported": false,
+  "credentialsExported": false,
+  "successClaimsAfterMutationResults": true
+}
