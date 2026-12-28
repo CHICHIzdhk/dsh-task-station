@@ -255,7 +255,7 @@ completed 为明确布尔值，false 表示取消完成。每个循环目标都�
 
 安装包包含三个 dist 运行文件、manifest、cordis.patch.yml、README、MIT 与第三方许可，更新记录、以及 docs 内 AI 指南、接入提示词、测试说明和验收记录。即使随包分发，指南也不会自动进入模型上下文，需要主动附给 Agent。
 
-本候选在 Linux、Node.js 24 下重新构建，179/179 自动测试通过。macOS 干净环境 beta.3 基线安装与本版升级/图标复核已完成；Windows 11 家庭版 / DSH 0.4.0-rc.1 已由用户实测确认可用，逐项清单未单独记录；本版真实模型十项用例已通过，见 [模型验收记录](REAL_MODEL_ACCEPTANCE.md)。详见 [测试说明](TESTING.md) 与 [本机验收记录](ACCEPTANCE.md)。以下是此前 0.12.0-beta.2 功能基线的历史验证范围：
+本版在 Linux、Node.js 24 下重新构建，179/179 自动测试通过；双发行包兼容与 macOS 更名安装、重启及完整存储保留均通过，见 [更名验收记录](RENAME_ACCEPTANCE.md)。beta.4 的图标复核和真实模型十项用例属于历史基线，见 [模型验收记录](REAL_MODEL_ACCEPTANCE.md)。Windows 11 家庭版 / DSH 0.4.0-rc.1 的用户实测也属于更名前基线，本次更名安装尚未在 Windows 重测。详见 [测试说明](TESTING.md) 与 [本机验收记录](ACCEPTANCE.md)。以下是此前 0.12.0-beta.2 功能基线的历史验证范围：
 
 - macOS 上的官方 DeepSeek Harness 0.4.0-rc.1，以及 Linux 隔离 0.4.0-alpha.1 运行库，自动测试均为 179/179。
 - 独立桌面环境已验证本版今日关联会话入口的导航及返回，以及安装文件、版本、任务数据保留。
