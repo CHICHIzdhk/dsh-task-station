@@ -1,17 +1,18 @@
 # DSH 用户任务站：AI 使用与维护指南
 
-> 面向使用本插件的 DSH Agent，以及接手开发的维护者。适用于 0.12.0-beta.3；后续版本请同时核对已注册工具和发布说明。本文不会自动注入模型上下文，可作为附件或项目上下文提供给 Agent。
+> 面向使用本插件的 DSH Agent，以及接手开发的维护者。适用于 0.12.0-beta.4；后续版本请同时核对已注册工具和发布说明。本文不会自动注入模型上下文，可作为附件或项目上下文提供给 Agent。
 
 ```yaml
 project: dsh-user-task-station
 package: '@chichi/dsh-user-task-station'
-version: 0.12.0-beta.3
+version: 0.12.0-beta.4
 storage_format: 7
 transport: Connection
 service: TaskStationService
 registered_tools: 7
 historical_desktop_baseline: DeepSeek Harness 0.4.0-rc.1
-release_candidate_install_acceptance: pending
+macos_clean_baseline_and_upgrade: passed
+windows_acceptance: pending
 scope: 当前 Host 的 owner 用户
 ```
 
@@ -250,11 +251,11 @@ completed 为明确布尔值，false 表示取消完成。每个循环目标都�
 
 ## 11. 兼容性与验收范围
 
-本指南对应 0.12.0-beta.3。插件包名称为 `chichi-dsh-user-task-station-0.12.0-beta.3.tgz`，校验值应以实际发布附件为准，不能用修改文档前的旧包校验值代替新发行版。
+本指南对应 0.12.0-beta.4。插件包名称为 `chichi-dsh-user-task-station-0.12.0-beta.4.tgz`，校验值应以实际发布附件为准，不能用修改文档前的旧包校验值代替新发行版。
 
-安装包包含三个 dist 运行文件、manifest、cordis.patch.yml、README、MIT 与第三方许可，更新记录、以及 docs 内 AI 指南、接入提示词和测试说明。即使随包分发，指南也不会自动进入模型上下文，需要主动附给 Agent。
+安装包包含三个 dist 运行文件、manifest、cordis.patch.yml、README、MIT 与第三方许可，更新记录、以及 docs 内 AI 指南、接入提示词、测试说明和验收记录。即使随包分发，指南也不会自动进入模型上下文，需要主动附给 Agent。
 
-本候选在 Linux、Node.js 24 下重新构建，179/179 自动测试通过。最终 macOS/Windows 和干净宿主安装验收待执行；详见 [测试说明](TESTING.md)。以下是此前 0.12.0-beta.2 功能基线的历史验证范围：
+本候选在 Linux、Node.js 24 下重新构建，179/179 自动测试通过。macOS 干净环境 beta.3 基线安装与本版升级/图标复核已完成；Windows 和本版真实模型验收待执行。详见 [测试说明](TESTING.md) 与 [本机验收记录](ACCEPTANCE.md)。以下是此前 0.12.0-beta.2 功能基线的历史验证范围：
 
 - macOS 上的官方 DeepSeek Harness 0.4.0-rc.1，以及 Linux 隔离 0.4.0-alpha.1 运行库，自动测试均为 179/179。
 - 独立桌面环境已验证本版今日关联会话入口的导航及返回，以及安装文件、版本、任务数据保留。

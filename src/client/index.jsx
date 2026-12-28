@@ -48,6 +48,11 @@ export function apply(ctx) {
   function Page({ t }) { return <TaskStationBoundary t={t}><TaskStationPage store={store} t={t} /></TaskStationBoundary>; }
   ctx.slots.inject('main', () => ctx.slots.register({ name: 'main', key: 'user-task-station', locale: 'user-task-station' }, Page));
   const t = ctx.locale.bind('user-task-station');
+  // The sidebar supplies icon size and owns the shared label font and spacing.
   ctx.slots.inject('sidebar.panellist', () => ctx.slots.register({ name: 'sidebar.panellist', id: 'user-task-station', order: -15,
-    locale: 'user-task-station', label: () => t('title') }, () => <span aria-hidden="true">☑</span>));
+    locale: 'user-task-station', label: () => t('title') }, ({ size = 16 }) => <svg aria-hidden="true" focusable="false" width={size} height={size} viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round"
+    style={{ display: 'block', flexShrink: 0 }}>
+    <rect x="2" y="2" width="20" height="20" rx="3" /><path d="m7 12 3.25 3.25L17 8.5" />
+  </svg>));
 }

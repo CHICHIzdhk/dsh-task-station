@@ -1,6 +1,6 @@
 {
   "name": "@chichi/dsh-user-task-station",
-  "version": "0.12.0-beta.3",
+  "version": "0.12.0-beta.4",
   "private": true,
   "type": "module",
   "description": "Personal task management plugin for DeepSeek Harness with recurring tasks and AI tools",
@@ -18,7 +18,8 @@
     "docs/AI_GUIDE.md",
     "docs/AI_PROMPT.md",
     "docs/TESTING.md",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "docs/ACCEPTANCE.md"
   ],
   "dsh": {
     "bundle": {
