@@ -1,0 +1,3 @@
+- insert:
+    - id: user-task-station
+      name: '@chichi/dsh-user-task-station'

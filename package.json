@@ -1,0 +1,55 @@
+{
+  "name": "@chichi/dsh-user-task-station",
+  "version": "0.12.0-beta.3",
+  "private": true,
+  "type": "module",
+  "description": "Personal task management plugin for DeepSeek Harness with recurring tasks and AI tools",
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./client": "./dist/client.js",
+    "./service": "./dist/service.mjs"
+  },
+  "files": [
+    "dist",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "docs/AI_GUIDE.md",
+    "docs/AI_PROMPT.md",
+    "docs/TESTING.md",
+    "CHANGELOG.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "licenses": "node scripts/licenses.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.3",
+    "@deepseek-ai/cordis": "4.2.2-alpha.3",
+    "@deepseek-ai/dsh-storage": "0.4.0-alpha.1",
+    "@deepseek-ai/dsh-storage-domain": "0.4.0-alpha.1",
+    "@deepseek-ai/dsh-storage-json": "0.4.0-alpha.1",
+    "zod": "4.6.6",
+    "@deepseek-ai/dsh-tools": "0.4.0-alpha.1",
+    "@deepseek-ai/dsh-session-data-persisted": "0.4.0-alpha.1",
+    "@deepseek-ai/dsh-session-projection": "0.4.0-alpha.1",
+    "@deepseek-ai/dsh-system-prompt": "0.4.0-alpha.1",
+    "@deepseek-ai/dsh-client-connection": "0.4.0-alpha.1"
+  },
+  "license": "MIT",
+  "author": "CHICHI",
+  "packageManager": "pnpm@10.28.0"
+}
