@@ -1,9 +1,9 @@
 {
-  "name": "@chichi/dsh-user-task-station",
-  "version": "0.12.0-beta.4",
+  "name": "dsh-task-station",
+  "version": "0.12.0-beta.5",
   "private": true,
   "type": "module",
-  "description": "Personal task management plugin for DeepSeek Harness with recurring tasks and AI tools",
+  "description": "Task Station for DeepSeek Harness: tasks, recurring plans and AI tools",
   "exports": {
     ".": "./dist/index.mjs",
     "./client": "./dist/client.js",
@@ -19,7 +19,9 @@
     "docs/AI_PROMPT.md",
     "docs/TESTING.md",
     "CHANGELOG.md",
-    "docs/ACCEPTANCE.md"
+    "docs/ACCEPTANCE.md",
+    "docs/UPGRADING.md",
+    "docs/RENAME_ACCEPTANCE.md"
   ],
   "dsh": {
     "bundle": {
@@ -52,5 +54,13 @@
   },
   "license": "MIT",
   "author": "CHICHI",
-  "packageManager": "pnpm@10.28.0"
+  "packageManager": "pnpm@10.28.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CHICHIzdhk/dsh-task-station.git"
+  },
+  "homepage": "https://github.com/CHICHIzdhk/dsh-task-station",
+  "bugs": {
+    "url": "https://github.com/CHICHIzdhk/dsh-task-station/issues"
+  }
 }

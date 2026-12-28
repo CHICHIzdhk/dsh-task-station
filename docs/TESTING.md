@@ -16,7 +16,11 @@ pnpm pack --pack-destination release
 
 测试默认使用仓库内 `.test-data`，不连接日常 DSH，不调用模型。需要指定依赖根时，设置 TASK_STATION_MODULE_ROOT；需要指定测试目录时，设置 TASK_STATION_TEST_ROOT。不要指向日常任务存储目录。
 
-## 0.12.0-beta.4 发布候选状态
+## 0.12.0-beta.5 更名验收
+
+本版 179/179 自动测试通过，并完成双发行包的数据与回执兼容检查、独立 macOS Desktop 更名安装及重启验证，见 [更名验收记录](RENAME_ACCEPTANCE.md)。已有用户必须遵循 [升级步骤](UPGRADING.md)，避免同时启用新旧包。
+
+## 0.12.0-beta.4 历史验收状态
 
 - Linux，Node.js 24：从新安装的开发依赖构建，179/179 自动测试通过。
 - 该版本的业务功能基线为 0.12.0-beta.2；主要改变为公开文档、MIT 和第三方许可、依赖锁文件、可移植的测试入口、打包内容及版本标识。

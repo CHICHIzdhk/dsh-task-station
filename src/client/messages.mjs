@@ -103,7 +103,7 @@ export const messages = {
     closed: 'Task station is reloading. Retry shortly.', cancelled: 'The operation was cancelled. Check the list before acting again.',
     reused: 'This operation identity was used for different content. Refresh and start a new operation.',
     syncLive: 'Live updates connected', syncConnecting: 'Connecting live updates…', syncStopped: 'Live updates paused. You can still refresh manually.', reconnect: 'Reconnect',
-    title: 'Task station', subtitle: 'Make a plan. Finish one thing at a time.', input: 'New task', placeholder: 'What would you like to finish next?',
+    title: 'Task Station', subtitle: 'Make a plan. Finish one thing at a time.', input: 'New task', placeholder: 'What would you like to finish next?',
     add: 'Add task', saving: 'Saving…', retry: 'Retry', refresh: 'Refresh', loading: 'Loading tasks…', emptyTitle: 'Start with one small thing',
     emptyHint: 'Add your first task, then check it off when done.', pending: 'To do', done: 'Completed', all: 'All tasks',
     error: 'Tasks could not be loaded or saved. Please retry.', conflict: 'The task list changed. It has been refreshed; try the change again.',

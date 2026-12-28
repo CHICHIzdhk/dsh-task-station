@@ -1,11 +1,11 @@
-# DSH 用户任务站：AI 使用与维护指南
+# 任务站 / Task Station：AI 使用与维护指南
 
-> 面向使用本插件的 DSH Agent，以及接手开发的维护者。适用于 0.12.0-beta.4；后续版本请同时核对已注册工具和发布说明。本文不会自动注入模型上下文，可作为附件或项目上下文提供给 Agent。
+> 面向使用本插件的 DSH Agent，以及接手开发的维护者。适用于 0.12.0-beta.5；后续版本请同时核对已注册工具和发布说明。本文不会自动注入模型上下文，可作为附件或项目上下文提供给 Agent。
 
 ```yaml
-project: dsh-user-task-station
-package: '@chichi/dsh-user-task-station'
-version: 0.12.0-beta.4
+project: dsh-task-station
+package: 'dsh-task-station'
+version: 0.12.0-beta.5
 storage_format: 7
 transport: Connection
 service: TaskStationService
@@ -251,7 +251,7 @@ completed 为明确布尔值，false 表示取消完成。每个循环目标都�
 
 ## 11. 兼容性与验收范围
 
-本指南对应 0.12.0-beta.4。插件包名称为 `chichi-dsh-user-task-station-0.12.0-beta.4.tgz`，校验值应以实际发布附件为准，不能用修改文档前的旧包校验值代替新发行版。
+本指南对应 0.12.0-beta.5。插件包名称为 `dsh-task-station-0.12.0-beta.5.tgz`，校验值应以实际发布附件为准，不能用修改文档前的旧包校验值代替新发行版。
 
 安装包包含三个 dist 运行文件、manifest、cordis.patch.yml、README、MIT 与第三方许可，更新记录、以及 docs 内 AI 指南、接入提示词、测试说明和验收记录。即使随包分发，指南也不会自动进入模型上下文，需要主动附给 Agent。
 
@@ -299,3 +299,8 @@ completed 为明确布尔值，false 表示取消完成。每个循环目标都�
 先说明你已理解：这是用户任务站、现有版本与七工具、今日/循环/关联的规则；随后按用户当下的请求执行。仅交接时无需新建示例任务、重跑全套测试或改代码。
 
 若用户要求实际操作，检查当前会话工具是否存在，读取最新列表再执行；若用户要求继续开发，先核对工作区与安装版本，阅读相关代码和最新验证记录，明确本轮改动及实测方法后推进。
+
+
+## 更名兼容
+
+旧包更名升级请读 [升级说明](UPGRADING.md)；先卸载旧包，保留 `user_task_station.json`，再安装新包。不要同时启用两份任务站，不要根据新包名另建存储。工具名和身份规则保持不变。
